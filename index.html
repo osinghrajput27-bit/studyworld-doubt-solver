@@ -2607,7 +2607,91 @@ body:not(.chat-open) .bottom-home-nav button.active span:first-child{
 }
 
     
+/* ZAQTIVO HOME SCREEN UPDATE */
+body:not(.chat-open){
+  background:#f5f7fb!important;
+  color:#172033!important;
+}
 
+body:not(.chat-open) .topbar{
+  max-width:1200px;
+  padding:18px 24px!important;
+}
+
+body:not(.chat-open) .brand-name strong{
+  color:#243b80!important;
+  background:none!important;
+}
+
+body:not(.chat-open) .brand-name span{
+  color:#64748b!important;
+}
+
+body:not(.chat-open) .home-welcome{
+  min-height:220px;
+  padding:35px 10px!important;
+}
+
+body:not(.chat-open) .home-welcome h1{
+  color:#172554!important;
+}
+
+body:not(.chat-open) .home-welcome p{
+  color:#64748b!important;
+}
+
+body:not(.chat-open) .home-welcome .hero-robot{
+  filter:none!important;
+}
+
+body:not(.chat-open) .section-title{
+  color:#172554!important;
+}
+
+body:not(.chat-open) .feature{
+  background:#fff!important;
+  border:1px solid #e2e8f0!important;
+  box-shadow:0 4px 15px #1e293b0c!important;
+  color:#172554!important;
+}
+
+body:not(.chat-open) .feature strong{
+  color:#172554!important;
+}
+
+body:not(.chat-open) .askbox{
+  background:#fff!important;
+  border:1px solid #dbe3f0!important;
+  box-shadow:0 5px 20px #1e293b0c!important;
+}
+
+body:not(.chat-open) .askbox textarea{
+  color:#172033!important;
+}
+
+body:not(.chat-open) .attach-toolbar .smallbtn{
+  border-radius:18px!important;
+ }
+ @media(max-width:600px){
+  body:not(.chat-open) .home-welcome{
+    grid-template-columns:1fr!important;
+    text-align:center!important;
+    padding:25px 8px!important;
+    min-height:auto!important;
+  }
+
+  body:not(.chat-open) .home-welcome .hero-robot{
+    font-size:100px!important;
+  }
+
+  body:not(.chat-open) .features{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  }
+
+  body:not(.chat-open) .attach-toolbar{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  }
+   }
 </style>
  <script src="https://accounts.google.com/gsi/client" async defer></script>
 </head>
@@ -2645,7 +2729,7 @@ body:not(.chat-open) .bottom-home-nav button.active span:first-child{
   </div>
  </div>
  <div class="top-right">
-  <button class="probtn" onclick="showUpgrade()">👑 Pro</button>
+
   <button class="avatar" onclick="showProfile()" aria-label="Profile">👤</button>
  </div>
 </header>
